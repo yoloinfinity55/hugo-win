@@ -1,0 +1,23 @@
+# Hugo default output directory
+/public
+
+# Hugo build lock file
+.hugo_build.lock
+
+# Temporary files
+*.tmp
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Node modules if using npm
+node_modules/
+
+# Logs
+*.log
